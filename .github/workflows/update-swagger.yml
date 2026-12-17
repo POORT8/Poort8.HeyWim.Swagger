@@ -4,6 +4,10 @@ on:
     - cron:  '0 10 * * *'
   workflow_dispatch:
 
+permissions:
+  contents: write        # push the swagger-ui-updates branch
+  pull-requests: write   # open the pull request
+
 jobs:
   updateSwagger:
     runs-on: ubuntu-latest
